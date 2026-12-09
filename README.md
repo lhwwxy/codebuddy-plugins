@@ -13,7 +13,7 @@ codebuddy plugin install agentic-router@lhwwxy-plugins
 
 | 插件 | 版本 | 说明 |
 |---|---|---|
-| [agentic-router](https://github.com/lhwwxy/CodeBuddy-agentic-router) | 0.1.0 | 学习型智能路由：评估任务类型与复杂度 → 四专家（rule/UCB/LinUCB/k-NN）+ EXP3 推荐档位 → 分发 lite/reasoning 子代理执行 → 结果回流数据飞轮，越用越准 |
+| [agentic-router](https://github.com/lhwwxy/CodeBuddy-agentic-router) | 0.1.1 | 学习型智能路由：评估任务类型与复杂度 → 四专家（rule/UCB/LinUCB/k-NN）+ EXP3 推荐档位 → 分发 lite/reasoning 子代理执行 → 结果回流数据飞轮，越用越准 |
 
 ## 结构
 
